@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>🎮 GameStore</h1>
+        <p>Sua próxima aventura começa aqui!</p>
+    </header>
+
+    <main>
+        <section class="banner">
+            <h2>Encontre seu próximo jogo favorito</h2>
+            <p>Os melhores jogos estão aqui.</p>
+        </section>
+
+        <section class="catalogo">
+            <h2>Jogos disponíveis</h2>
+            <input type="text" id="pesquisa" placeholder="Pesquisar jogo...">
+            <div id="lista-jogos" class="jogos"></div>
+        </section>
+
+        <section class="carrinho">
+            <h2>🛒 Meu carrinho</h2>
+            <div id="itens-carrinho"></div>
+            <p id="mensagem-vazia">Seu carrinho está vazio.</p>
+            <h3>Total: <span id="total">R$ 0,00</span></h3>
+            <button id="finalizar-compra">Finalizar compra</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>GameStore © 2026 - Projeto escolar</p>
+    </footer>
+</body>
+</html>
